@@ -1,0 +1,14 @@
+# Quantum Gain-Robust Speed Limits
+
+> Exact first-order and sharp fixed-order small-angle time costs for phase-sensitive qubit gates with common static multiplicative gain error.
+
+- [Overview](README.md)
+- [Operational model](science/model.md)
+- [Exact isotropic optimum](science/isotropic.md)
+- [Finite-jet scaling theorem](science/jet-scaling.md)
+- [Interpretation and open questions](science/interpretation.md)
+- [Related work](references/RELATED_WORK.md)
+- [Learning route](learning/README.md)
+- [Thirty milestones](learning/MILESTONES.md)
+- [Educational bridge](learning/JEAN_BRIDGE.md)
+- [Verification](verification/README.md)
