@@ -44,3 +44,9 @@ The [learning route](learning/README.md) includes thirty milestones and an [educ
 The [runnable checks](verification/README.md) independently verify finite polynomial identities and selected pulse trajectories. They complement, rather than replace, the analytical proofs. The higher-order results fix the correction order before taking the small-target-angle limit; they do not give optimal finite-angle timings for two-axis control, or uniform costs as the order grows.
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
+
+## Selective control with gain correction
+
+The leading logarithmic time coefficient for a gain-corrected resonant flip is the squared minimum robust area divided by 4Δ arcsin ε. The gain constraint applies to the resonant propagator.
+
+[Derivation](science/robust-selectivity.md) · [Frequency-Selective-Gate-Time](https://github.com/GoGoKo699/Frequency-Selective-Gate-Time)
