@@ -242,6 +242,8 @@ The narrative develops two related contributions: an exact minimum-time result f
 
 ### M30 — The robust speed-limit story as a whole
 
+**Application.** Lift a transverse trajectory to the unit sphere. Use its vector area and endpoints to test whether a proposed pulse is robust. [Check the argument](../science/robust-selectivity.md).
+
 - **Central question:** What do the exact and scaling laws tell us about the price of error cancellation?
 - **Understanding target:** Integrate the exact isotropic first-order law with the fixed-order isotropic and uniform mixed-axis equatorial laws; explain why common static gain, charged norm-bounded time, phase-sensitive gates, and control-axis restrictions enter each claim. Identify the difference between established exponents and remaining finite-angle or explicit-synthesis problems.
 - **Dependencies and story role:** M12–M29. Synthesizes both the exact extremal argument and the local bracket-weight argument.
